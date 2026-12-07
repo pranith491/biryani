@@ -1,0 +1,5 @@
+Real food photograph sources used by the website (loaded from their original image hosts):
+Chicken biryani: https://images.unsplash.com/photo-1559528896-c5310744cce8
+Mutton biryani: https://antera.com.au/assets/images/dishes/mutton_biryani.jpg
+Paneer biryani: Swiggy food catalog image.
+Note: the current build references hosted photographs rather than bundling copies. Check each host's current image terms before redistributing or deploying.

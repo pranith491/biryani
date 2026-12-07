@@ -1,0 +1,3 @@
+package com.bickynani.restaurant.controller;
+import com.bickynani.restaurant.dto.AuthRequest;import com.bickynani.restaurant.service.AuthService;import jakarta.validation.Valid;import org.springframework.web.bind.annotation.*;import java.util.Map;
+@RestController @RequestMapping("/api/auth") public class AuthController {private final AuthService auth;public AuthController(AuthService a){auth=a;}@PostMapping("/register") public Map<String,Object> register(@Valid @RequestBody AuthRequest r){return auth.register(r);}@PostMapping("/login") public Map<String,Object> login(@Valid @RequestBody AuthRequest r){return auth.login(r);}}
